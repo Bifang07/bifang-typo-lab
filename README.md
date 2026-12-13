@@ -17,6 +17,28 @@
 - **GitHub Pages 在线工作台**：https://bifang07.github.io/bifang-typo-lab/
 - 支持桌面端浏览器直接开箱使用，数据与工程配置保存在本地，无需后端即可完成设计并导出高清成图。
 
+## 界面预览
+
+<p align="center">
+  <img src="./docs/preview-workbench.png" alt="比方的排版实验室 · 瑞士国际主义经典工作台全景" width="100%" />
+</p>
+<p align="center"><sub>工作台全景：定制大师范式缩略图 · 画布自由微调 · 24 套设计师配色板</sub></p>
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./docs/preview-orbit.png" alt="星图环绕 · 360° 环形文字与 3D 浮球" width="100%" />
+      <br />
+      <sub><strong>星图环绕 · 浮球环绕</strong>（360° 环形文字轨道 + 3D 渐变浮球）</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="./docs/preview-neon.png" alt="酸性荧光 · 液态波纹发光回声" width="100%" />
+      <br />
+      <sub><strong>酸性荧光 · 液态波纹</strong>（流体 S 型路径字 + 霓虹发光回声）</sub>
+    </td>
+  </tr>
+</table>
+
 ---
 
 ## 核心特性
